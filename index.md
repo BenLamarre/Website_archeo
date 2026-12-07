@@ -3,6 +3,9 @@
 Personal Digital Archeology Project
 An exploration of the littering habbits of Carleton University students around the bus stop on University Drive.
 
+
+
+
 [raw data images](part_two)   |   [charts and tables](part_three)
 
 

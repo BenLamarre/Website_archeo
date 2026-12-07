@@ -12,6 +12,7 @@ An exploration of the littering habbits of Carleton University students around t
 # introduction 
   The Primary question examined by this project is: "what can be learned by the litter produced by students on the Carleton Univeristy Campus?" This is examined by using the bus stop on University drive as a case study.
 
+
 [find the paradata here](paradata)
 
 

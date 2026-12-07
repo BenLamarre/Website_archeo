@@ -31,3 +31,9 @@ The experiment was done by recording the location and type of all of the litter 
   allow="fullscreen"
   allowfullscreen
 ></iframe> 
+
+
+When looking at the completed map, it appeared as though there was a correlation between benches and litter. The map also showed that there might be a correlation between benches that were not in front of an opening and having more litter. These connection was explored
+
+For the puroses of this experiment, near = within 1 foot. 
+

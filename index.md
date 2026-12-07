@@ -1,13 +1,15 @@
 ## welcome to my project 
 
-## intro
-
-This material is the first material that your visitor sees
+Personal Digital Archeology Project
+An exploration of the littering habbits of Carleton University students around the bus stop on University Drive.
 
 [raw data images](part_two)   |   [charts and tables](part_three)
 
 
+# introduction 
+  The Primary question examined by this project is: "what can be learned by the litter produced by students on the Carleton Univeristy Campus?" This is examined by using the bus stop on University drive as a case study.
 
+[find the paradata here](paradata)
 
 
 <iframe

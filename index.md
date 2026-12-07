@@ -47,3 +47,11 @@ The expected result is as follows:
 
 <img src="expected_value.png" alt="expected value" width="700">
 
+
+
+
+Taken together with the Chi-Squared test of association, this is the result 
+
+<img src="Chi_squared.jpg" alt="Chi squared" width="900">
+
+

@@ -45,5 +45,5 @@ This was the observed result.
 
 The expected result is as follows: 
 
-
+<img src="expected_value.png" alt="expected value" width="700">
 

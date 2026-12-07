@@ -12,6 +12,13 @@ An exploration of the littering habbits of Carleton University students around t
 [find the paradata here](paradata)
 
 
+
+
+
+# metholology 
+
+The experiment was done by recording the location and type of all of the litter within the University drive bus stop. The bus stop was carefully measured and a map was drawn. Pins for each of the pieces of litter were then placed on top of the map. Click each pin for the information on it. 
+
 <iframe
   src="https://interactiveimage.com/embed/773ec396-2695-4821-bc2e-9239bf3d0bca"
   style="width:100%;border:0;aspect-ratio:1294/1080;overflow:hidden;display:block;"

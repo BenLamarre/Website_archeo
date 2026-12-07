@@ -5,6 +5,7 @@ Personal Digital Archeology Project
 An exploration of the littering habbits of Carleton University students around the bus stop on University Drive
 
 <img>[Carleton Bus Stop](bus_stop.png) 
+<img src="bus_stop.png" alt="Carleton Bus Stop" width="500">
 
 
 [raw data images](part_two)   |   [charts and tables](part_three) | [find the paradata here](paradata)

@@ -1,7 +1,7 @@
 
 
 ---
-title: Personal Digital Archeology Project
+title: "Personal Digital Archeology Project"
 description: An exploration of the littering habbits of Carleton University students around the bus stop on University Drive
 ---
 

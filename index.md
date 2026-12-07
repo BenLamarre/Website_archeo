@@ -37,6 +37,13 @@ When looking at the completed map, it appeared as though there was a correlation
 
 For the puroses of this experiment, near = within 1 foot. 
 
+This was the observed result.
 <img src="Table_1.png" alt="table one" width="700">
+
+
+
+
+The expected result is as follows: 
+
 
 

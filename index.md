@@ -55,3 +55,6 @@ Taken together with the Chi-Squared test of association, this is the result
 <img src="Chi_squared.jpg" alt="Chi squared" width="900">
 
 
+
+
+The results of the test of association leads to the conclusion that there is some association between the relationship between benches, openings in the bus stop, and the presence of litter. What exactly the association is is unclear. My leading theory is twofold. Firstly, my theory is that people are more willing to litter around a bench then they are on open ground. That is based primarily on the clustering that occurs around benches. What openings contribute to the conclusion is more natural. Wind. The objects found below the bench in front of the bus stop opening (a popcicle stick and a plastic ring) are objects that are too heavy to blow around by a gust of wind. The other benches are protected from direct gusts of wind by the solid walls around them. The exposed bench is not. This could result in the lack of litter found beneath the bench. 

@@ -7,7 +7,7 @@ An exploration of the littering habbits of Carleton University students around t
 <img src="bus_stop.png" alt="Carleton Bus Stop" width="700">
 Image taken from Google Maps
 
-[raw data images](part_two)   |   [charts and tables](part_three) | [find the paradata here](paradata)
+[raw data images](part_two)   |   [charts and tables](part_three) | [paradata](paradata)
 
 
 # introduction 
